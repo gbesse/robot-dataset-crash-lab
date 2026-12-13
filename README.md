@@ -60,3 +60,12 @@ npm run format:check
 ```
 
 Quatorze tests incluent seize SIGKILL de matrice, reprise, contrôle défectueux, corruption d’image, orphelins, protection des chemins, décodage MCAP et CRC PNG. Le navigateur teste le rapport réel MCAP en FR/EN/ES et mobile. CI Python 3.11/3.12, paquets et roue installée hors sources. Code de sortie 0 si le protocole témoin passe et le défaut du contrôle est détecté ; 1 pour une assertion de matrice fausse ; 2 pour une erreur d’exécution. Licence MIT, alpha de recherche.
+
+
+## Mise à jour / Update / Actualización
+
+Une reprise ne peut plus annoncer le succès sur une cible inférieure au nombre d’épisodes déjà visibles.
+
+Reject resume targets below the number of already committed episodes.
+
+Rechazar objetivos de reanudación inferiores a los episodios ya confirmados.
