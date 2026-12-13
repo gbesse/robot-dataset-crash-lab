@@ -137,6 +137,8 @@ def resume(root, target_episodes=3, frame_encoding="jsonl"):
     snapshot = inspect(root)
     if not snapshot["valid"]:
         raise ValueError("invalid_committed_dataset")
+    if type(target_episodes) is not int or target_episodes < snapshot["visible_episodes"]:
+        raise ValueError("Nombre cible invalide / Invalid target episode count / Cantidad objetivo de episodios no válida")
     for episode in range(snapshot["visible_episodes"], target_episodes):
         write_episode(root, episode, "safe", frame_encoding=frame_encoding)
     return inspect(root)
